@@ -1,0 +1,341 @@
+* {
+margin: 0;
+padding: 0;
+box-sizing: border-box;
+font-family: 'Poppins';
+}
+
+body {
+    background: url(assets/img/FondoHollowKnightSilksong.jpeg) no-repeat center center;
+    background-color: black;
+    color: #333; 
+}
+
+.header {
+    background-color: #1b1f3a;
+    color: white;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px;
+    animation-name: rotar_360;
+    animation-duration: 30s;
+    animation-iteration-count: infinite;
+}
+
+.menu a {
+    color: white;
+    margin-left: 20px;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.banner {
+    background-size: cover;
+    text-align: center;
+    color: white;
+    padding: 80px 20px;
+    background-color: #333;
+    animation-name: mover_arriba_abajo, rotar_360;
+    animation-duration: 10s;
+    animation-iteration-count: infinite;
+}
+
+.banner h1 {
+    font-size: 3em;
+    margin-bottom: 10px;
+}
+
+.productos {
+    display: flex;
+    justify-content: space-around;
+    flex-wrap: wrap;
+    padding: 40px 20px;
+    animation-name: mover_arriba_abajo, rotar_360;
+    animation-duration: 15s;
+    animation-iteration-count: infinite;
+}
+
+.producto {
+    background-color: white;
+    border-radius: 10px;
+    padding: 20px;
+    margin: 20px;
+    width: 250px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+    text-align: center;
+    animation-name: mover_arriba_abajo, rotar_360;
+    animation-duration: 5s;
+    animation-iteration-count: infinite;
+}
+
+.producto img {
+    max-width: 100%;
+    border-radius: 10px;
+    animation-name: mover_arriba_abajo, rotar_360;
+    animation-duration: 10s;
+    animation-iteration-count: infinite;
+}
+
+.producto button {
+    margin-top: 10px;
+    padding: 10px;
+    background-color: #ff4747;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    animation-name: mover_arriba_abajo, rotar_360;
+    animation-duration: 10s;
+    animation-iteration-count: infinite;
+}
+
+.producto button:hover {
+    background-color: #e63939;
+}
+
+.ver_mas {
+    margin-top: 10px;
+    background-color: #ff4747;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    animation-name: mover_arriba_abajo, rotar_360;
+    animation-duration: 10s;
+    animation-iteration-count: infinite;
+}
+
+.ver_mas:hover {
+    background-color: #e63939;
+    animation-name: escalar;
+    animation-duration: 1s;
+    animation-iteration-count: infinite;
+}
+
+.botones_de_ver_mas {
+    width: 98%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-top: 10px;
+    background-color: #ffffff;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    animation-name: mover_arriba_abajo;
+    animation-duration: 10s;
+    animation-iteration-count: infinite;
+}
+.footer {
+    background-color: #1b1f3a;
+    color: white;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    margin-top: 40px;
+    height: 115px;
+    animation-name: rotar_360;
+    animation-duration: 5s;
+    animation-iteration-count: infinite;
+}
+
+@keyframes rotar_360 
+{
+
+    0% {
+
+        transform: rotate(0deg)
+
+    }
+
+    100% {
+
+        transform: rotate(360deg)
+
+    }
+
+}
+
+@keyframes mover_arriba_abajo {
+    
+    25% {
+
+        transform:translateY(2000px);
+
+    }
+
+    50% {
+
+        transform:translateY(0px);
+
+    }
+
+    75% {
+
+        transform:translateY(-2000px);
+
+    }
+
+    100% {
+
+        transform:translateY(0px);
+
+    }
+
+}
+
+@media (max-width: 340px) {
+    
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Poppins';
+}
+
+body {
+    background: url(assets/img/FondoHollowKnightSilksong.jpeg) no-repeat center center;
+    background-color: black;
+    color: #333; 
+}
+
+.header {
+    background-color: #1b1f3a;
+    color: white;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 10px;
+}
+
+.menu a {
+    color: white;
+    margin-left: 20px;
+    text-decoration: none;
+    font-weight: bold;
+    
+}
+
+.banner {
+    background-size: cover;
+    text-align: center;
+    color: white;
+    padding: 70px 20px;
+    background-color: #333;
+}
+
+.banner h1 {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 2em;
+    margin-bottom: 10px;
+}
+
+.productos {
+    display: flex;
+    justify-content: space-around;
+    flex-wrap: wrap;
+    padding: 40px 20px;
+}
+
+.producto {
+    background-color: white;
+    border-radius: 10px;
+    padding: 20px;
+    margin: 20px;
+    width: 250px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+    text-align: center;
+}
+
+.producto img {
+    max-width: 100%;
+    border-radius: 10px;
+    animation-name: rotar_360;
+    animation-duration: 10s;
+    animation-iteration-count: infinite;
+}
+
+.producto button {
+    margin-top: 10px;
+    padding: 10px;
+    background-color: #ff4747;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+.producto button:hover {
+    background-color: #e63939;
+    animation-name: escalar;
+    animation-duration: 1s;
+    animation-iteration-count: infinite;
+}
+
+.ver_mas {
+    padding: 5px;
+    margin-top: 10px;
+    background-color: #ff4747;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+.ver_mas:hover {
+    background-color: #e63939;
+    animation-name: escalar;
+    animation-duration: 1s;
+    animation-iteration-count: infinite;
+}
+
+.botones_de_ver_mas {
+    width: 100%;
+    height: 60px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-top: 10px;
+    background-color: #ffffff;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+.footer {
+    background-color: #1b1f3a;
+    color: white;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    margin-top: 40px;
+    height: 120px;
+    width: 100%;
+    font-size: 1em;
+}
+
+@keyframes escalar 
+{
+
+    50% {
+
+        transform: scale(2);
+
+    }
+
+    100% {
+
+        transform: scale(1);
+
+    }
+
+}
+
+}
